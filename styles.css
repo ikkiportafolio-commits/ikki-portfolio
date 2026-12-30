@@ -2,6 +2,8 @@
 
 /* Avatar principal de IKKI */
 .art{height:460px;min-width:0;overflow:visible}
-.hero-avatar{position:relative;z-index:2;display:block;width:100%;height:100%;object-fit:contain;object-position:center}
-@media(max-width:800px){.art{height:390px}}
-@media(max-width:560px){.art{height:340px}}
+.hero-avatar{position:relative;z-index:2;display:block;width:80%;height:80%;max-width:410px;max-height:410px;object-fit:contain;object-position:center;margin:auto}
+@media(max-width:800px){.art{height:390px}.hero-avatar{width:82%;height:82%;max-width:360px;max-height:360px}}
+@media(max-width:560px){.art{height:340px}.hero-avatar{width:86%;height:86%;max-width:310px;max-height:310px}}
+/* Mejor contraste de las etiquetas de software en modo oscuro */
+body.dark .skill-text{color:#fff;background:#252525;border-color:#555}
