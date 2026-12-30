@@ -1,24 +1,13 @@
-# IKKI — Portafolio web
+# IKKI — Portafolio creativo
 
-Portafolio bilingüe (español/inglés) de Diego Constantino Gaytán.
+Sitio estático para GitHub Pages. Incluye cuatro categorías: edición audiovisual, fotografía, identidad visual y contenido para redes sociales.
 
-## Identidad visual
-Basada en la paleta de referencia de **somos aloh**:
-- Amarillo: `#FDCE10`
-- Azul: `#2549F4`
-- Coral: `#EF4B32`
-- Marfil: `#F5F3ED`
-- Blanco: `#FFFFFF`
-- Negro: `#000000`
+## Publicación
+1. Descomprime el paquete.
+2. Sube el contenido de esta carpeta al repositorio `ikki-portfolio`, reemplazando los archivos anteriores.
+3. Conserva `assets/` completo.
+4. En GitHub Pages usa `main` y `/ (root)`.
 
-IKKI mantiene su identidad profesional independiente. La referencia compartida es únicamente una dirección visual.
+Los videos se reproducen al hacer clic y se muestran en una ventana modal. El selector ES/EN y el modo oscuro están incluidos.
 
-## Publicar con GitHub Pages
-1. Crea un repositorio público llamado `ikki-portfolio`.
-2. Sube `index.html`, `styles.css`, `script.js`, `README.md` y la carpeta `assets` a la raíz.
-3. Abre **Settings → Pages**.
-4. En **Build and deployment**, elige **Deploy from a branch**.
-5. Selecciona `main` y `/ (root)` y guarda.
-
-## Antes de publicar
-Las tarjetas de proyectos son composiciones provisionales. Sustitúyelas por trabajos reales, imágenes y videos propios. Revisa las fechas y agrega enlaces profesionales si deseas.
+Nota: revisa las fechas de experiencia y los datos de contacto antes de considerar definitiva la publicación.
