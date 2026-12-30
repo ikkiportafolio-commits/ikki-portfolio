@@ -27,3 +27,23 @@ function closeVideo(){
 modal.querySelector('.modal-close').addEventListener('click',closeVideo);
 modal.addEventListener('click',e=>{if(e.target===modal)closeVideo();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeVideo();});
+
+
+// Menu hamburguesa para navegacion movil
+const menuToggle=document.getElementById('menu-toggle');
+const primaryNav=document.getElementById('primary-nav');
+function closeMenu(){
+  primaryNav.classList.remove('open');
+  menuToggle.setAttribute('aria-expanded','false');
+  menuToggle.setAttribute('aria-label','Abrir menú');
+}
+menuToggle.addEventListener('click',()=>{
+  const isOpen=menuToggle.getAttribute('aria-expanded')==='true';
+  if(isOpen){closeMenu();return;}
+  primaryNav.classList.add('open');
+  menuToggle.setAttribute('aria-expanded','true');
+  menuToggle.setAttribute('aria-label','Cerrar menú');
+});
+primaryNav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMenu();});
+window.addEventListener('resize',()=>{if(window.innerWidth>700)closeMenu();});
